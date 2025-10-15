@@ -1,0 +1,6 @@
+{
+  "name": "instant-popup-proxy",
+  "version": "1.0.0",
+  "main": "api/define.js",
+  "type": "module"
+}
